@@ -1,1 +1,3 @@
-As a System Analyst,I will be in a role of making sure for analysing,modelling and designing the system.I would have also to make sure the GitHub is kept neat and tidy so that all the team can access it as and when they need to
+As a System Analyst,I will be in a role of making sure for analysing,modelling and designing the system.I would have also to make sure the GitHub is kept neat and tidy so that all the team can access it as and when they need to.
+
+My role will also include the creation of ERD and class diagrams to further aid the developers and to plan the system accordingly. These diagrams need to match the system correctly and will help construct the project according to the plan we have set out through these diagrams.
