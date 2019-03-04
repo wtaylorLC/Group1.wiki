@@ -1,0 +1,1 @@
+As a System Analyst,I will be in a role of making sure for analysing,modelling and designing the system.I would have also to make sure the GitHub is kept neat and tidy so that all the team can access it as and when they need to
