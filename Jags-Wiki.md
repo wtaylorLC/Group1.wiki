@@ -1,4 +1,4 @@
-Developers Role 
+#h1 Developers Role 
 
 In this project my role will be the developer’s role. My role will consist of taking ownership of one or more issues that we will face while making our group project. 
 
