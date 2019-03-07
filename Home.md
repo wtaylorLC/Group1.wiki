@@ -1,5 +1,21 @@
 # Welcome to the Group1 wiki!
 
+
+# Group Contributors:
+•	**Martin Kovac (Developer / Tester)**
+
+**•	Jagvinder Nagra (Developer / Tester)**
+
+**•	Sehrish Aftab (Systems Analyst / Coordinator)**
+
+**•	Aftab Khan (Systems Analyst / Coordinator)**
+
+**•	Christine Bankale (Systems Analyst / Coordinator**
+
+
+
+# Scenario:
+
 Our Scenario is to develop a project that will allow users to review films. This project brief states that we must create a website that enables users to add comments, reviews & ratings for the films that currently exist within the database.
 These reviews will be marked with a rating system out of ten, which will include a league table of films from best to worst. 
 
