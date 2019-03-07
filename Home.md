@@ -10,7 +10,7 @@
 
 **•	Aftab Khan (Systems Analyst / Coordinator)**
 
-**•	Christine Bankale (Systems Analyst / Coordinator**
+**•	Christine Bankale (Systems Analyst / Coordinator)**
 
 
 
