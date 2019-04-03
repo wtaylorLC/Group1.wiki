@@ -3,16 +3,14 @@
 ## 
 
 
-![Screen Designs for MVC Project 1](https://user-images.githubusercontent.com/46994239/54887036-59c24980-4e86-11e9-8f1b-1c9e7109059d.png)
+![Slide1](https://user-images.githubusercontent.com/46994220/55519809-4e82d100-5671-11e9-841b-b3c79e9e5637.PNG)
+
 
 
 ![Screen Designs for MVC Project 2](https://user-images.githubusercontent.com/46994239/54887063-a1e16c00-4e86-11e9-858e-155e37d6fe0f.png)
 
 
 ![Screen Designs for MVC Project 3](https://user-images.githubusercontent.com/46994239/54887071-c8070c00-4e86-11e9-919a-7053c374e618.png)
-
-
-![Screen Designs for MVC Project 4](https://user-images.githubusercontent.com/46994239/54887083-e4a34400-4e86-11e9-936c-6df2f585404b.png)
 
 
 ![Screen Designs for MVC Project 5](https://user-images.githubusercontent.com/46994239/54887092-fa186e00-4e86-11e9-969d-75d34d83b58b.png)
