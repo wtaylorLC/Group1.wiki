@@ -37,9 +37,15 @@ The main purpose of screen design to give developer a vision for the project and
 
 ![Slide15](https://user-images.githubusercontent.com/46994239/56033718-09b80380-5d1d-11e9-81d0-1caf3d736d29.PNG)
 
-![Slide16](https://user-images.githubusercontent.com/46994239/56033723-0d4b8a80-5d1d-11e9-9805-569532d5bb73.PNG)
+![Movie Review Screen Designs](https://user-images.githubusercontent.com/46994239/56063574-925b9180-5d67-11e9-8842-dd4a5695b7af.png)
 
-![Slide17](https://user-images.githubusercontent.com/46994239/56033734-13416b80-5d1d-11e9-9fd7-2fc7b6358d91.PNG)
+
+![Movie Review Screen Designs 01](https://user-images.githubusercontent.com/46994239/56063598-9f788080-5d67-11e9-9f61-7fbb0b38ebd8.png)
+
+![Movie Review Screen Designs02](https://user-images.githubusercontent.com/46994239/56063606-a43d3480-5d67-11e9-86a4-ae134f4fca7f.png)
+
+
+
 
 
 
