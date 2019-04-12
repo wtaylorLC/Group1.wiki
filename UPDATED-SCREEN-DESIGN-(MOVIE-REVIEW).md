@@ -1,3 +1,9 @@
+
+## **Screen Design**
+
+The main purpose of screen design to give developer a vision for the project and explain the sequence and functions of the pages. This document is helpful for system development.
+
+
 ## 
 
 
